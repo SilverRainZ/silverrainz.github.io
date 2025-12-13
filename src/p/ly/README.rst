@@ -29,3 +29,7 @@ Scheme Functions
 ``inc/etude.ly::make-etude``
    | Generate melodies and harmonies in 12 keys for practice
    | 为曲子生成 12 个调的旋律、和声供练习使用
+
+``./inc/small-triads.ly::{low,medium,high}PositionTriads 
+   | Generate fretboard diagrams for triads on the highest 3 strings. 
+   | 生成 小型三和弦__ （仅用三根高音弦组成的三和弦及其转位）的吉他指板图

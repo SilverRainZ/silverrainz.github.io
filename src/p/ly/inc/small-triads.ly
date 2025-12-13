@@ -74,13 +74,25 @@
       $diagram
   #}))
 
-lowPositionTriads = $(define-scheme-function
+
+lowPositionTriads = #(define-void-function
    () ()
    #{
     \store-triad-diagrams \chordmode { c   } #(define-a-style-triad-diagram  5)
-    \store-triad-diagrams \chordmode { d:m } #(define-am-style-triad-diagram  7)
+    \store-triad-diagrams \chordmode { d:m } #(define-am-style-triad-diagram 7)
     \store-triad-diagrams \chordmode { e:m } #(define-dm-style-triad-diagram 5)
     \store-triad-diagrams \chordmode { f   } #(define-d-style-triad-diagram  6)
     \store-triad-diagrams \chordmode { g   } #(define-e-style-triad-diagram  3)
     \store-triad-diagrams \chordmode { a:m } #(define-em-style-triad-diagram 5)
+  #})
+
+mediumPositionTriads = #(define-void-function
+   () ()
+   #{
+    \store-triad-diagrams \chordmode { c   } #(define-e-style-triad-diagram  8)
+    \store-triad-diagrams \chordmode { d:m } #(define-em-style-triad-diagram 10)
+    \store-triad-diagrams \chordmode { e:m } #(define-am-style-triad-diagram 9)
+    \store-triad-diagrams \chordmode { f   } #(define-a-style-triad-diagram  10)
+    \store-triad-diagrams \chordmode { g   } #(define-d-style-triad-diagram  8)
+    \store-triad-diagrams \chordmode { a:m } #(define-dm-style-triad-diagram 10)
   #})
