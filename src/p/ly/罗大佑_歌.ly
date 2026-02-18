@@ -29,7 +29,7 @@ melody = \fixed c' {
   \acciaccatura{d} e8 e e e e4 g
   f8. (g16 f8 e) d4 r8 g,
   \acciaccatura{c} d8 d d d d4 c8. d16
-  e'2 r4 r8 g,
+  e2 r4 r8 g,
 
   %9
   \acciaccatura{d} e8 e e e e4 g
