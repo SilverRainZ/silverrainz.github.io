@@ -2,7 +2,7 @@
 % small-triad.ly
 % ==============
 %
-% Generate fretboard diagrams for triads on the highest 3 strings. 
+% Generate fretboard diagrams for triads on the highest 3 strings.
 %
 % .. seealso::
 %
@@ -22,43 +22,43 @@
          "") ; make sure the last elements also have a trailing semicolon (;)
        ";")))
 
-#(define (define-a-style-triad-diagram root)
-   (define-small-triad-diagram root 
+#(define (define-a-style-triad-diagram base)
+   (define-small-triad-diagram base
       0 ; root
       0 ; 3rd
      -2 ; 5th
    ))
 
-#(define (define-am-style-triad-diagram root)
-   (define-small-triad-diagram root 
+#(define (define-am-style-triad-diagram base)
+   (define-small-triad-diagram base
       0 ; root
      -1 ; 3rd
      -2 ; 5th
    ))
 
-#(define (define-d-style-triad-diagram root)
-   (define-small-triad-diagram root 
+#(define (define-d-style-triad-diagram base)
+   (define-small-triad-diagram base
      -1 ; 5th
       0 ; root
      -1 ; 3rd
    ))
 
-#(define (define-dm-style-triad-diagram root)
-   (define-small-triad-diagram root 
+#(define (define-dm-style-triad-diagram base)
+   (define-small-triad-diagram base
      -1 ; 5th
       0 ; root
      -2 ; 3rd
    ))
 
-#(define (define-e-style-triad-diagram root)
-   (define-small-triad-diagram root 
+#(define (define-e-style-triad-diagram base)
+   (define-small-triad-diagram base
       1 ; 3rd
       0 ; 5th
       0 ; root
    ))
 
-#(define (define-em-style-triad-diagram root)
-   (define-small-triad-diagram root 
+#(define (define-em-style-triad-diagram base)
+   (define-small-triad-diagram base
       0 ; 3rd
       0 ; 5th
       0 ; root
@@ -78,21 +78,21 @@
 lowPositionTriads = #(define-void-function
    () ()
    #{
-    \store-triad-diagrams \chordmode { c   } #(define-a-style-triad-diagram  5)
-    \store-triad-diagrams \chordmode { d:m } #(define-am-style-triad-diagram 7)
-    \store-triad-diagrams \chordmode { e:m } #(define-dm-style-triad-diagram 5)
-    \store-triad-diagrams \chordmode { f   } #(define-d-style-triad-diagram  6)
-    \store-triad-diagrams \chordmode { g   } #(define-e-style-triad-diagram  3)
-    \store-triad-diagrams \chordmode { a:m } #(define-em-style-triad-diagram 5)
+    \store-triad-diagrams \chordmode { c     } #(define-a-style-triad-diagram  5)
+    \store-triad-diagrams \chordmode { d:m   } #(define-am-style-triad-diagram 7)
+    \store-triad-diagrams \chordmode { e:m/b } #(define-dm-style-triad-diagram 5)
+    \store-triad-diagrams \chordmode { f/c   } #(define-d-style-triad-diagram  6)
+    \store-triad-diagrams \chordmode { g/b   } #(define-e-style-triad-diagram  3)
+    \store-triad-diagrams \chordmode { a:m/c } #(define-em-style-triad-diagram 5)
   #})
 
 mediumPositionTriads = #(define-void-function
    () ()
    #{
-    \store-triad-diagrams \chordmode { c   } #(define-e-style-triad-diagram  8)
-    \store-triad-diagrams \chordmode { d:m } #(define-em-style-triad-diagram 10)
-    \store-triad-diagrams \chordmode { e:m } #(define-am-style-triad-diagram 9)
-    \store-triad-diagrams \chordmode { f   } #(define-a-style-triad-diagram  10)
-    \store-triad-diagrams \chordmode { g   } #(define-d-style-triad-diagram  8)
-    \store-triad-diagrams \chordmode { a:m } #(define-dm-style-triad-diagram 10)
+    \store-triad-diagrams \chordmode { c/e   } #(define-e-style-triad-diagram  8)
+    \store-triad-diagrams \chordmode { d:m/f } #(define-em-style-triad-diagram 10)
+    \store-triad-diagrams \chordmode { e:m   } #(define-am-style-triad-diagram 9)
+    \store-triad-diagrams \chordmode { f     } #(define-a-style-triad-diagram  10)
+    \store-triad-diagrams \chordmode { g/d   } #(define-d-style-triad-diagram  8)
+    \store-triad-diagrams \chordmode { a:m/e } #(define-dm-style-triad-diagram 10)
   #})
