@@ -96,3 +96,14 @@ mediumPositionTriads = #(define-void-function
     \store-triad-diagrams \chordmode { g/d   } #(define-d-style-triad-diagram  8)
     \store-triad-diagrams \chordmode { a:m/e } #(define-dm-style-triad-diagram 10)
   #})
+
+highPositionTriads = #(define-void-function
+   () ()
+   #{
+    \store-triad-diagrams \chordmode { c/g   } #(define-d-style-triad-diagram  13)
+    \store-triad-diagrams \chordmode { d:m/a } #(define-dm-style-triad-diagram 15)
+    \store-triad-diagrams \chordmode { e:m/g } #(define-em-style-triad-diagram 12)
+    \store-triad-diagrams \chordmode { f/a   } #(define-e-style-triad-diagram  13)
+    \store-triad-diagrams \chordmode { g     } #(define-a-style-triad-diagram  12)
+    \store-triad-diagrams \chordmode { a:m   } #(define-am-style-triad-diagram 14)
+  #})
