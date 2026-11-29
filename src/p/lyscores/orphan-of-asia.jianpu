@@ -1,0 +1,208 @@
+title=亚细亚的孤儿
+composer=罗大佑
+1=F
+3/4
+4=80
+ChordsRoman
+
+chords=
+\key f \major
+f2. f
+\repeat volta 2 {
+f f f f d:m d:m g:m c:7 g:m bes g:m g:m g:m bes c:7 f f
+}
+\repeat volta 2 {
+bes f bes f bes a:m g:m c:7 g:m bes g:m g:m g:m bes c:7 f f
+f f f f d:m d:m g:m c:7 g:m bes g:m g:m g:m bes c:7 f f
+f f f f d:m a:m g:m c:7 g:m bes g:m g:m g:m bes g:m f f
+}
+\repeat volta 2 { f f f f }
+
+LP:
+\set Staff.midiInstrument = "flute"
+\set melismaBusyProperties = #'()
+:LP
+
+% Intro.
+0 - - | 0 - - |
+
+% Verses: sing the two lyric lines on successive passes.
+R{
+5,. q3 q5,. s6, |
+q2. s1 ~ 1 q2 ( q3 ) |
+5 5 g[5] q6. s5 ~ |
+5 - - |
+q6 g[6] s7 \( ( s6 ) ~ q6. \) s5 ~ q5. s5 ~ |
+q5 3. q0. s1 |
+2 q2. s1 s2 ( s3 ) q2 ~ |
+2 - - |
+q2 2 ( q1 ) q1. s6, ~ |
+q6, q1 1 q0. s6, |
+q2 ( q3 ) q2. s1 q6, q2 ~ |
+2 - - |
+q2 2. q1 q6, ~ |
+q6, 1. g[6] q5,. s5, |
+2 q2. s1 s2 ( s3 ) q1 ~ |
+1 - - ~ |
+1 - 0 |
+}
+
+% Chorus; the second pass substitutes 真理 for 道理.
+R{
+q1' 1' ( q6 ) q6. s6 |
+q5 3. q0. s5 |
+q6. s1' q1'. s6 s1' ( s6 ) q5 ~ |
+5 0 0 |
+q1' 1' ( q6 ) q6. s6 |
+q5 3. q0. s1 |
+2 q2. s1 s2 ( s3 ) q2 ~ |
+2 - - |
+q2 2. q1. s1 |
+q6, 1. q0. s6, |
+q2 ( q3 ) q2. s1 q6, q2 ~ |
+2 - - |
+q2 2. q1 q6, ~ |
+q6, 1. g[6] q5,. s5, |
+2 q2. s3 ~ 3 |
+1 - - ~ |
+1 0 0 |
+
+% Reprise of the first verse.
+5,. q3 q5,. s6, |
+q2. s1 ~ 1 q2 ( q3 ) |
+5 5 g[5] q6. s5 ~ |
+5 - - |
+q6 g[6] s7 \( ( s6 ) ~ q6. \) s5 ~ q5. s5 ~ |
+q5 3. q0. s1 |
+2 q2. s1 s2 ( s3 ) q2 ~ |
+2 - - |
+q2 2 q1 ~ q1. s6, ~ |
+q6, q1 ~ 1 q0. s6, |
+q2 ( q3 ) q2. s1 q6, q2 ~ |
+2 - - |
+q2 2. q1 q6, ~ |
+q6, 1. g[6] q5,. s5, |
+2 q2. s1 s2 ( s3 ) q1 ~ |
+1 - - ~ |
+1 - 0 |
+
+% Wordless refrain.
+3 3 2 |
+1 2 3 |
+5 5 6 |
+3 - - |
+6 g[1'] 7 6 |
+5 3 q1. s6, |
+2 q2. s1 q2. s3 |
+2 - - |
+2 2 1 |
+6, 1 6, |
+q2. s3 q2. s1 6, |
+2 - - |
+2 2 1 |
+6, 1 q6,. s5, |
+2 q2. s1 q2. s3 |
+1 - - ~ |
+1 - - |
+}
+
+% Repeat ad libitum and fade out.
+R{
+5,. q3 q5,. s6, |
+q2. s1 ~ 1 q2 ( q3 ) |
+5 5 g[5] q6. s5 ~ |
+5 - - |
+}
+
+L:
+亚 细 亚 的
+孤 儿 _ 在 _
+风 中 哭 泣
+_ _ _
+黄 色 _ _ 的 _ 脸
+_ 孔 有
+红 色 的 污 _ 泥
+_ _ _
+黑 色 _ 的 眼
+_ _ 珠 有
+白 _ 色 的 恐 惧
+_ _ _
+西 风 在 东
+_ 方 唱 着
+悲 伤 的 歌 _ 曲
+_ _ _
+_ _
+多 少 _ 人 在
+追 寻 那
+解 不 开 的 问 _ 题
+_
+多 少 _ 人 在
+深 夜 里
+无 奈 地 叹 _ 息
+_ _ _
+多 少 人 的
+眼 泪 在
+无 _ 言 中 抹 去
+_ _ _
+亲 爱 的 母
+_ 亲 这 是
+什 么 道 _
+理 _ _
+_
+亚 细 亚 的
+孤 儿 _ 在 _
+风 中 哭 泣
+_ _ _
+黄 色 _ _ 的 _ 脸
+_ 孔 有
+红 色 的 污 _ 泥
+_ _ _
+黑 色 的 _ 眼
+_ 珠 _ 有
+白 _ 色 的 恐 惧
+_ _ _
+西 风 在 东
+_ 方 唱 着
+悲 伤 的 歌 _ 曲
+_ _ _
+_ _
+啦 啦 啦
+啦 啦 啦
+啦 啦 啦
+啦 _ _
+啦 啦 啦
+啦 啦 啦 啦
+啦 啦 啦 啦 啦
+啦 _ _
+啦 啦 啦
+啦 啦 啦
+啦 啦 啦 啦 啦
+啦 _ _
+啦 啦 啦
+啦 啦 啦 啦
+啦 啦 啦 啦 啦
+啦 _ _
+_ _ _
+亚 细 亚 的
+孤 儿 _ 在 _
+风 中 哭 泣
+_ _ _
+
+L:
+亚 细 亚 的
+孤 儿 _ 在 _
+风 中 哭 泣
+_ _ _
+没 有 _ _ 人 _ 要
+和 你 玩
+平 等 的 游 _ 戏
+_ _ _
+每 个 _ 人 都
+想 _ 要 你
+心 _ 爱 的 玩 具
+_ _ _
+亲 爱 的 孩
+_ 子 _ 你
+为 何 _ 哭 _ 泣
+_ _ _
+_ _

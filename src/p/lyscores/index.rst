@@ -10,6 +10,13 @@
    :local:
    :backlinks: none
 
+.. toctree::
+   :titlesonly:
+   :maxdepth: 1
+   :glob:
+
+   *
+
 .. _alice:
 
 Alice
