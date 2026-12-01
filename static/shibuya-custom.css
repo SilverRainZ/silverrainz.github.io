@@ -15,3 +15,71 @@ dl.field-list {
     display: grid;
     grid-template-columns: fit-content(30%) auto;
 }
+
+/*
+ * Isso integration: adapt the comment form to Shibuya's colors and typography
+ * while preserving its compact field/action grouping and responsive layout.
+ * All Isso-specific rules below serve this purpose.
+ */
+
+/* Keep Isso's colors in sync with the theme, including dark mode. */
+#isso-thread {
+    --isso-primary-text-color: var(--sy-c-text);
+}
+
+#isso-thread :is(input, textarea, .isso-preview) {
+    color: inherit;
+    background: inherit;
+    border-color: var(--sy-c-border);
+}
+
+#isso-thread .isso-auth-section {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: .5rem 0;
+}
+
+/* Override article paragraph spacing without changing comment text. */
+#isso-thread .isso-auth-section p {
+    margin: 0;
+}
+
+#isso-thread .isso-input-wrapper {
+    flex: 0 1 25%;
+    min-width: 0;
+}
+
+#isso-thread .isso-input-wrapper label {
+    font-size: .875rem;
+    color: var(--sy-c-light);
+    margin-bottom: .25rem;
+}
+
+#isso-thread .isso-input-wrapper input {
+    width: 100%;
+}
+
+#isso-thread .isso-auth-section input {
+    font-size: .875rem;
+}
+
+#isso-thread .isso-post-action {
+    display: contents;
+    float: none;
+}
+
+#isso-thread .isso-post-action > input[name] {
+    margin-inline-start: auto;
+}
+
+#isso-thread .isso-post-action > input[type="submit"] {
+    order: 1;
+    margin-inline-start: .25rem;
+}
+
+@media (max-width: 600px) {
+    #isso-thread .isso-input-wrapper {
+        flex-basis: 100%;
+    }
+}
