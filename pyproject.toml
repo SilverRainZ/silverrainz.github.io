@@ -51,7 +51,7 @@ docs = [
     "sphinxnotes-fasthtml",
     "pyyaml",
     "sphinxnotes-poc @ git+https://github.com/sphinx-notes/poc.git@master",
-    "shibuya==2026.1.9",
+    "shibuya==2026.7.12",
     "sphinxnotes-render @ git+https://github.com/sphinx-notes/render.git@master",
     "sphinxnotes-project",
 ]
