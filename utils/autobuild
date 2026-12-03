@@ -5,7 +5,7 @@
 source "$(dirname $0)/common.sh"
 
 # See also ../pyproject.toml.
-sphinxautobuild="uv run sphinx-autobuild"
+sphinxautobuild="uv run --no-sync sphinx-autobuild"
 host=localhost
 port=30500
 
