@@ -9,35 +9,6 @@
 吉他
 ====
 
-Ibanez EWP14
-------------
-
-.. dev:: _
-   :id: ewp14
-   :type: guitar
-   :web: https://www.ibanez.com/usa/products/detail/ewp14_2y_08.html
-   :startat: 2023
-
-调弦
-   A, D, G, C, E, A
-
-琴弦
-   尽量用软的，目前 EJ15 感觉不错。
-
-Martinez MSCC-14RS
-------------------
-
-.. dev:: _
-   :id: mscc-14rs
-   :type: guitar
-   :web: https://martinezguitars.cn/item/111
-   :startat: 2021
-
-拾音器
-   型号：Fishman Presys Blend，说明书__
-
-   __ https://www.washburn.com/wp-content/uploads/2018/08/Fishman-presys_blend_user_guide.pdf
-
 Chillman ERA
 ------------
 
@@ -56,19 +27,48 @@ Chillman ERA
 - 尾钉不在琴尾的中心而在上方，一些背带可能会有点短
 - 需要一个专用的琴架，目前网上 99 且没有平替
 
+Martinez MSCC-14RS
+------------------
+
+.. dev:: _
+   :id: mscc-14rs
+   :type: guitar
+   :web: https://martinezguitars.cn/item/111
+   :startat: 2021
+
+拾音器
+   型号：Fishman Presys Blend，说明书__
+
+   __ https://www.washburn.com/wp-content/uploads/2018/08/Fishman-presys_blend_user_guide.pdf
+
 退役
 ----
 
-.. dev:: Yamaha FG730
-   :id: fg730
+.. dev:: Ibanez EWP14
+   :id: ewp14
    :type: guitar
-   :endat: 2020
+   :web: https://www.ibanez.com/usa/products/detail/ewp14_2y_08.html
+   :startat: 2023
+   :endat: 2026-11
+
+   调弦
+      A, D, G, C, E, A
+
+   琴弦
+      尽量用软的，目前 EJ15 感觉不错。
+
+   其实很少弹，基本有 :dev:`chillman` 就够了，咸鱼出掉了。
 
 .. dev:: Tagima TG530
    :id: tg530
    :type: guitar
    :startat: 2024-02
    :endat: 2024-08
+
+.. dev:: Yamaha FG730
+   :id: fg730
+   :type: guitar
+   :endat: 2020
 
 周边设备
 ========
