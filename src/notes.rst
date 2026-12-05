@@ -53,7 +53,7 @@ SilverRainZ 的笔记
          我用 :doc:`/notes/man/lily` 做的一些谱子
       :doc:`/p/ly/index` 
          Lilypond 支持用 Scheme 扩展，我用它实现了一些方便的音乐函数。
-         源码单独放在 :ghrepo:`SilverRainZ/bullet.ly`
+         源码位于本站的 ``src/p/ly/`` 目录，与笔记一同维护。
       吉他
          业余爱好者，水平初级，自娱自乐。
 
