@@ -305,7 +305,7 @@ lilypond_include_paths = ['/p/ly/inc']
 
 extensions.append('sphinxnotes.recentupdate')
 recentupdate_count = 6
-recentupdate_exclude_commit = ['skip-recentupdate', 'conf']
+recentupdate_skip_commit = ['skip-recentupdate', 'conf']
 
 if _D.is_public():
     extensions.append('sphinxext.opengraph')
