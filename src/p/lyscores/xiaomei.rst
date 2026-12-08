@@ -12,6 +12,7 @@
 原谱来自网络 [#]_。
 
 .. jianpuinclude:: xiaomei.jianpu
+   :interactive:
 
 伴奏节奏
 ========

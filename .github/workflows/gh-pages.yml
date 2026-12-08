@@ -14,6 +14,8 @@ concurrency:
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+  # Interactive playback currently requires this exact engine version.
+  LILYPOND_VERSION: '2.26.0'
 
 jobs:
   pages:
@@ -31,7 +33,11 @@ jobs:
         sudo update-locale
     - uses: awalsh128/cache-apt-pkgs-action@v1.6.1
       with:
-        packages: lilypond timidity imagemagick fonts-noto-cjk graphviz plantuml ffmpeg
+        packages: timidity imagemagick fonts-noto-cjk graphviz plantuml ffmpeg
+    - name: Setup LilyPond
+      uses: codello/setup-lilypond@v0
+      with:
+        lilypond-version: ${{ env.LILYPOND_VERSION }}
     - run: | # See also https://github.com/nguyenvulong/QA/issues/82
         sudo ln -s /usr/lib/x86_64-linux-gnu/blas/libblas.so.3 /usr/lib/x86_64-linux-gnu/ || true
         sudo ln -s /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3 /usr/lib/x86_64-linux-gnu || true
@@ -50,7 +56,9 @@ jobs:
         pyproject_extras: ''
         pyproject_group: docs
         pypi_installer: uv
-        sphinx_build_options: --conf-dir .
+        sphinx_build_options: >-
+          --conf-dir .
+          -D lilypond_lilypond_args=${{ runner.tool_cache }}/lilypond/${{ env.LILYPOND_VERSION }}/x64/bin/lilypond
         cache: true
         python_version: 3.14
         sphinx_version: 9.1.0

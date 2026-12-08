@@ -5,6 +5,7 @@
 原谱来自网络 [#]_。节奏同 :doc:`/p/lyscores/xiaomei`，3/4 拍前四后八。
 
 .. jianpuinclude:: orphan-of-asia.jianpu
+   :interactive:
 
 前四后八分附点
 ==============
