@@ -1,6 +1,7 @@
 html_theme_options = {
     'accent_color': 'teal',
     'color_mode': 'light',
+    'show_ai_links': False,  # Avoid asymmetric title padding from the copy-page wrapper.
     'github_url': f'https://github.com/SilveRrainZ',
     'nav_links': [
         {
