@@ -1,0 +1,578 @@
+title=小妹
+composer=罗大佑
+OctavesAfter
+1=D
+3/4,4
+4=100
+ChordsRoman
+
+chords=
+\key d \major
+s4 g2. fis2.:m g2. d2. d2. b2.:m e2:m a4 d2.
+a4 b4:m a4 d2. d2. g2. d2. g2. fis2.:m g2. a2. d2. d2. g2. d2. g2. fis2.:m g2. a2. g2. fis2.:m g2. d2. b2.:m e2. e2.:m a2.
+g2. fis2.:m g2. d2. d2. b2.:m e2.:m a2. g2. fis2.:m g2. d2. d2. b2.:m e2:m a4 d2.
+a4 b4:m a4 d2. d2. g2. d2. g2. fis2.:m g2. a2. d2. d2. g2. d2. g2. fis2.:m g2. a2. g2. fis2.:m g2. d2. b2.:m e2. e2.:m a2.
+g2. fis2.:m g2. d2. d2. b2.:m e2.:m a2. g2. fis2.:m g2. d2. d2. b2.:m e2:m a4 d2.
+g2. fis2.:m g2. d2. d2. b2.:m e2:m a4 d2. a4 b4:m a4
+d2. d2. g2. d2. g2. fis2.:m g2. a2. d2. d2. g2. d2. g2. fis2.:m g2. a2. g2. fis2.:m g2. d2. b2.:m e2. e2.:m a2.
+g2. fis2.:m g2. d2. d2. b2.:m e2.:m a2. g2. fis2.:m g2. d2. d2. b2.:m e2:m a4 d2.
+g2. fis2.:m g2. d2. d2. b2.:m e2.:m a2. g2. fis2.:m g2. d2. d2. b2.:m e4:m a2 d2.
+
+LPH:
+\layout {
+  \context { \RhythmicStaff \RemoveAllEmptyStaves }
+  \context { \Score \override RehearsalMark.extra-offset = #'(-3 . 3) }
+}
+:LPH
+
+LP:
+\set Staff.midiInstrument = "flute"
+\set melismaBusyProperties = #'()
+:LP
+
+
+% Intro.
+% W00.
+q0. s1 |
+LP:
+\once \omit Staff.TimeSignature
+:LP
+3/4,2.
+
+% W01.
+q1' q6 ~ 6 ~ q6. s1' |
+% W02.
+7.. s7 ~ q7. s7 |
+% W03.
+6. s5 s6 q1'. s6 |
+% W04.
+5.. s2 ~ q2 q1 |
+% W05.
+g[2] q3. s5 ~ 5 ~ q5. s3 |
+% W06.
+q6. s5 ~ 5 q3. s2 ~ |
+\break
+% W07.
+2 q2. s1 q2. s3 |
+% W08.
+1 - - |
+
+% Verse 1.
+% W09.
+5,7, 6,1 7,2 |
+% W10.
+q5 q5 ~ 5. q3 |
+% W11.
+q6 q5 ~ 5. q3 |
+% W12.
+g[2] q1 q1 ~ 1. q6, |
+\break
+% W13.
+q2 q3 ~ 3. q1 |
+% W14.
+1' - ~ q1' q1' |
+% W15.
+q7 q7 ~ 7 q0 q7 |
+% W16.
+q6 q6 ~ q6. s6 s1' ( q6. ) |
+% W17.
+5 - 0 |
+% W18.
+q5 q5 ~ 5. q3 |
+\break
+% W19.
+q6 q5 ~ 5. q3 |
+% W20.
+q1 q1 ~ 1. s6, s2 ~ |
+% W21.
+s2 q3. ~ 3 q0. s1 |
+% W22.
+1' - q1'. s1' |
+% W23.
+q7. s7 ~ 7 - |
+% W24.
+q6 q6 ~ q6. s6 s5 ( s6 ) q7 ~ |
+\break
+% W25.
+7 - - |
+% W26.
+q1' q1' ~ 1'. q1' |
+% W27.
+q7 q7 ~ q7. s7 q7. s7 |
+% W28.
+q6 q6 ~ q6. s6 s1' ( s6 ) q5 ~ |
+% W29.
+5 0 q0. s5 |
+% W30.
+q6 q6 ~ 6. q5 |
+\break
+% W31.
+3 ~ q3. s1 q3 q2 ~ |
+% W32.
+2 - - ~ |
+% W33.
+2 0 q0. s1 |
+
+% Chorus 1; first ending.
+% W34.
+1' - q0 q1' ( |
+% W35.
+q7 ) q7 ~ q7. s7 q7. s7 |
+% W36.
+q6 q6 ~ q6. s6 s1' ( s6 ) q5 ~ |
+\break
+% W37.
+5 q0 q1 q1. s2 |
+% W38.
+s3 q5. ~ 5. q3 |
+% W39.
+q6 q5 ~ 5. q3 |
+% W40.
+q2 q2 ~ q2. s1 q3 q2 ~ |
+% W41.
+2 - q0. s1 |
+% W42.
+1' - q0 s7 ( s1' |
+\break
+% W43.
+q7 ) q7 q0 7 q6 ~ |
+% W44.
+6 q0 q6 3[ q1' q6 q5 ] ~ |
+% W45.
+5 0 0 |
+% W46.
+q3 q5 ~ 5. q3 |
+% W47.
+q6 q5 ~ 5 q3 q2 ~ |
+% W48.
+2 q2. s1 q2. ( s3 ) |
+\break
+% W49.
+1 - - |
+
+% Verse 2.
+% W09.
+5,7, 6,1 7,2 |
+% W10 / v2.
+q5 q5 ~ 5. q3 |
+% W11 / v2.
+q6 q5 ~ 5. q3 |
+% W12 / v2.
+g[2] q1 q1 ~ 1. q6, |
+% W13 / v2.
+q2 q3 ~ 3. q1 |
+\break
+% W14 / v2.
+1' - q1' q1' |
+% W15 / v2.
+q7 q7 ~ q7 q7 ~ q7 q7 |
+% W16 / v2.
+q6 q6 ~ q6. s6 3[ q1' q6 q5 ] ~ |
+% W17 / v2.
+5 - 0 |
+% W18 / v2.
+q5 q5 ~ 5. q3 |
+% W19 / v2.
+q6 q5 ~ 5. q3 |
+\break
+% W20 / v2.
+q1 q1 ~ 1.. ( s6, ) ( |
+% W21 / v2.
+q2 ) q3 ~ 3 q0. s1 |
+% W22 / v2.
+1' - q1'. s1' |
+% W23 / v2.
+q7. s7 q0. s7 q7. s7 |
+% W24 / v2.
+q6. s6 ~ q6. s6 s5 ( s6 ) q7 ~ |
+% W25.
+7 - - |
+\break
+% W26 / v2.
+q1' q1' ~ 1'. q1' |
+% W27 / v2.
+q7 q7 ~ 7 q0. s7 |
+% W28 / v2.
+q6 q6 ~ q6. s6 s1' ( s6 ) q5 ~ |
+% W29 / v2.
+5 0 0 |
+% W30 / v2.
+q6 q6 ~ 6.. s5 |
+% W31 / v2.
+s2 ( s3 ) q1 ~ 1 s0 ( s3 ) q2 ~ |
+\break
+% W32 / v2.
+s2 ~ q2. ~ 2 - ~ |
+% W33.
+2 0 q0. s1 |
+
+% Chorus 2; second ending.
+% W34.
+1' - q0 q1' ( |
+% W35.
+q7 ) q7 ~ q7. s7 q7. s7 |
+% W36.
+q6 q6 ~ q6. s6 s1' ( s6 ) q5 ~ |
+% W37.
+5 q0 q1 q1. s2 |
+\break
+% W38.
+s3 q5. ~ 5. q3 |
+% W39.
+q6 q5 ~ 5. q3 |
+% W40.
+q2 q2 ~ q2. s1 q3 q2 ~ |
+% W41.
+2 - q0. s1 |
+% W42.
+1' - q0 s7 ( s1' |
+% W43.
+q7 ) q7 q0 7 q6 ~ |
+\break
+% W44.
+6 q0 q6 3[ q1' q6 q5 ] ~ |
+% W45.
+5 0 0 |
+% W46.
+q3 q5 ~ 5. q3 |
+% W47.
+q6 q5 ~ 5 q3 q2 ~ |
+% W48.
+2 q2. s1 q2. ( s3 ) |
+% W50.
+1 - - |
+\break
+
+% Interlude.
+% W51.
+q1' q6 ~ 6 ~ q6. s1' |
+% W52.
+7. q2 ( q7. ) s7 |
+% W53.
+6.. s6 q1'. s6 |
+% W54.
+5.. s2 ~ q2 q1 |
+% W55.
+g[2] q3. s5 ~ 5 ~ q5. s3 |
+% W56.
+q6. s5 ~ 5 q3. s2 ~ |
+\break
+% W57.
+2 q2. s1 q2. s3 |
+% W58.
+1 - - |
+% W59.
+5,7, 6,1 7,2 |
+
+% Verse 3.
+% W60.
+q5 q5 ~ 5. q3 |
+% W61.
+q6 q5 ~ 5. q3 |
+% W62.
+g[2] 1 - ~ q1 q6, |
+\break
+% W63.
+q2 q3 ~ 3. q1 |
+% W64.
+1' - ~ q1' q1' |
+% W65.
+q7 q7 ~ 7 q0 q7 |
+% W66.
+q6 q6 ~ q6. s6 s1' ( q6. ) |
+% W67.
+5 - 0 |
+% W68.
+q5 5. q3 q3 |
+\break
+% W69.
+q6 q5 ~ 5. q3 |
+% W70.
+s2 ( s1 ) q1 ~ 1. ( q6, ) |
+% W71.
+q2 q3 ~ 3 q0. s1 |
+% W72.
+1' - q1'. s7 ~ |
+% W73.
+q7 q7 ~ 7 q0. s7 |
+% W74.
+q6 q6 ~ q6. s6 s5 ( s6 ) q7 ~ |
+\break
+% W75.
+7 - - |
+% W76.
+q1' q1' ~ 1' q1'. s1' |
+% W77.
+q7 q7 ~ 7 ~ q7. s7 |
+% W78.
+q6 q6 ~ q6. s6 s1' ( s6 ) q5 ~ |
+% W79.
+5 0 q0. s5 |
+% W80.
+q6 q6 ~ 6 g[6] q5. s3 ~ |
+\break
+% W81.
+q3 q1 ~ 1 q0. s1 |
+% W82.
+s3 ( s2 ) q2 ~ 2 - ~ |
+% W83.
+2 0 q0. s1 |
+
+% D.S.: chorus; third ending.
+% W34.
+1' - q0 q1' ( |
+% W35.
+q7 ) q7 ~ q7. s7 q7. s7 |
+% W36.
+q6 q6 ~ q6. s6 s1' ( s6 ) q5 ~ |
+\break
+% W37.
+5 q0 q1 q1. s2 |
+% W38.
+s3 q5. ~ 5. q3 |
+% W39.
+q6 q5 ~ 5. q3 |
+% W40.
+q2 q2 ~ q2. s1 q3 q2 ~ |
+% W41.
+2 - q0. s1 |
+% W42.
+1' - q0 s7 ( s1' |
+\break
+% W43.
+q7 ) q7 q0 7 q6 ~ |
+% W44.
+6 q0 q6 3[ q1' q6 q5 ] ~ |
+% W45.
+5 0 0 |
+% W46.
+q3 q5 ~ 5. q3 |
+% W47.
+q6 q5 ~ 5 q3 q2 ~ |
+% W48.
+2 q2. s1 q2. ( s3 ) |
+\break
+% W84.
+1 - ~ q1. s1 |
+
+% Final chorus; Fine.
+% W85.
+1' - q0 q1' ( |
+% W86.
+q7 ) q7 ~ q7. s7 q7. s7 |
+% W87.
+q6 q6 ~ q6. s6 s1' ( s6 ) q5 ~ |
+% W88.
+5 q0 q1 q1. s2 |
+% W89.
+s3 q5. ~ 5. q3 |
+\break
+% W90.
+q6 q5 ~ 5. q3 |
+% W91.
+q2 q2 ~ q2. s1 q3 q2 ~ |
+% W92.
+2 - q0. s1 |
+% W93.
+1' - q0 s7 ( s1' |
+% W94.
+q7 ) q7 q0 7 q6 ~ |
+% W95.
+6 q0 q6 3[ q1' q6 q5 ] ~ |
+\break
+% W96.
+5 0 0 |
+% W97.
+q3 q5 ~ 5. q3 |
+% W98.
+q6 q5 ~ 5 q3 q2 ~ |
+% W99.
+2 q2. ^"渐慢" s1 q2. ( s3 ) |
+% W100.
+1 - - |
+
+L:
+_
+_ _ _ _ _
+_ _ _ _
+_ _ _ _ _
+_ _ _ _
+_ _ _ _ _
+_ _ _ _ _
+_ _ _ _ _
+_ _ _
+_ _ _
+秋 风 _ 已
+萧 瑟 _ 地
+吹 过 _ 了
+林 梢 _ 小
+妹 _ _ 快
+披 上 _ 我
+身 上 _ 的 外 _
+套 _
+黑 夜 _ 已
+笼 罩 _ 这
+城 市 _ 的 苦
+_ 恼 _ 小
+妹 _ 让 我
+将 你 _ _
+轻 轻 _ 地 拥 _ 抱
+_ _ _
+双 手 _ 要
+握 紧 _ 抗 拒 那
+流 言 _ 的 困 _ 扰
+_ 那
+命 运 _ 无
+情 _ 的 怒 潮
+_ _ _
+_ 小
+妹 _ 小
+_ 妹 _ 我 们 有
+温 暖 _ 的 过 _ 去
+_ 我 们 有
+迷 惑 _ 的
+现 在 _ 与
+未 知 _ 的 将 来
+_ _ 小
+妹 _ 小 _
+_ 妹 该 去
+_ 的 会 _ 去
+_
+该 来 _ 的
+会 来 _ 命 运
+_ 不 能 更 _
+改 _ _
+_ _ _
+回 过 _ 头
+看 看 _ 那
+幼 年 _ 的
+纯 真 _ 小
+妹 _ 让 我
+为 你 _ 抹 _ 去
+眼 中 _ 的 灰 _ 尘
+_ _
+父 亲 _ 的
+墓 冢 _ 上
+香 火 _ _
+余 灰 _ 小
+妹 _ 何 不
+与 我 共 饮 这
+仅 有 _ 的 一 _ 杯
+_ _ _
+醉 笑 _ 看
+人 间 _ 的
+无 聊 _ 与 是 _ 非
+_
+醉 卧 _ 与
+心 _ 灵 _ 同 _
+_ 睡 _ _
+_ 小
+妹 _ 小
+_ 妹 _ 我 们 有
+温 暖 _ 的 过 _ 去
+_ 我 们 有
+迷 惑 _ 的
+现 在 _ 与
+未 知 _ 的 将 来
+_ _ 小
+妹 _ 小 _
+_ 妹 该 去
+_ 的 会 _ 去
+_
+该 来 _ 的
+会 来 _ 命 运
+_ 不 能 更 _
+改 _ _
+_ _ _ _ _
+_ _ _ _
+_ _ _ _
+_ _ _ _
+_ _ _ _ _
+_ _ _ _ _
+_ _ _ _ _
+_ _ _
+_ _ _
+看 看 _ 那
+异 国 _ 拍
+摄 _ _ 的
+相 片 _ 小
+妹 _ _ 可
+记 得 _ 那
+青 山 _ 与 温 _
+泉 _
+挥 挥 手 的
+黑 影 _ 再
+看 _ 我 _ _
+一 眼 _ 小
+妹 _ 可 记
+_ 得 _ 我
+白 色 _ 的 从 _ 前
+_ _ _
+命 运 _ 早 已
+注 定 _ _ 这
+红 楼 _ 的 姻 _ 缘
+_ 这
+宿 命 _ 中 难
+_ 舍 _ 的
+姻 _ 缘 _ _
+_ 小
+妹 _ 小
+_ 妹 _ 我 们 有
+温 暖 _ 的 过 _ 去
+_ 我 们 有
+迷 惑 _ 的
+现 在 _ 与
+未 知 _ 的 将 来
+_ _ 小
+妹 _ 小 _
+_ 妹 该 去
+_ 的 会 _ 去
+_
+该 来 _ 的
+会 来 _ 命 运
+_ 不 能 更 _
+改 _ _ 小
+妹 _ 小
+_ 妹 _ 我 们 有
+温 暖 _ 的 过 _ 去
+_ 我 们 有
+迷 惑 _ 的
+现 在 _ 与
+未 知 _ 的 将 来
+_ _ 小
+妹 _ 小 _
+_ 妹 该 去
+_ 的 会 _ 去
+_
+该 来 _ 的
+会 来 _ 命 运
+_ 不 能 更 _
+改 _ _
+
+
+% The interlude pickup overlaps the sung second ending (W50).
+NextPart
+OctavesAfter
+ChordsRoman
+3/4,4
+LP:
+\set Staff.midiInstrument = "flute"
+\override Staff.Rest.transparent = ##t
+\omit Staff.TimeSignature
+\omit Staff.BarLine
+\transpose c d {
+:LP
+0 |
+3/4,2.
+LP:
+\repeat unfold 89 { s2. }
+:LP
+0 0
+LP:
+\once \override Staff.Rest.transparent = ##f
+:LP
+q0. s1 |
+LP:
+\repeat unfold 65 { s2. }
+}
+:LP
