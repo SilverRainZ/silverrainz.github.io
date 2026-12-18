@@ -1,0 +1,219 @@
+title=K歌之王
+composer=陈辉阳
+OctavesAfter
+1=D
+4/4
+4=76
+ChordsRoman
+
+% The borrowed C/D needs an explicit flat in Roman notation.
+chords=
+\key d \major
+d1 \once \override ChordName.text = \markup { \concat { \flat "VII/D" } } c2/d g2:maj7 b1:m a1
+\repeat volta 2 {
+d2 a2 b2:m7 fis2:m g2 d2 e2:m7 a2 d2 a2 b2:m7 fis2:m
+\alternative {
+\volta 1 {
+g2 d2 e2:m7 d2 d2:7 g2 d2 e2:m7 d2
+g2 d2 e2:m7 d2 b2:m7 b2:m7/ais b2:m7/a b2:m/gis
+e2:m7 g2 a2:sus4 a2
+}
+\volta 2 { g2 d2 e2:m7 a2 }
+}
+d2 a2 b2:m7 fis2:m g2 e2:m7 g2 a2
+d2 a2 b2:m7 fis2:m g2 e2:m7
+}
+\alternative {
+\volta 1 {
+g2 a2 b2:m7 a2 g2 b1:m/gis
+g2 d2 e2:m7 a2 d2 fis2:m g2 a2 d2 g2 a2 d2
+}
+\volta 2 { g2 a2 }
+}
+b2:m a2 g2 a2 b2:m a2
+g2 b2:m/gis g2 d2 e2:m7 a2 d2 d1
+d2 a2 b2:m7 fis2:m g2 d2 e2:m7 d1
+
+LP:
+% Keep the volta brackets clear of lyrics in the cropped SVG.
+\override Score.VoltaBracket.stencil = #(grob-transformer 'stencil
+  (lambda (grob original) (stencil-pad-around 1 original)))
+\set Staff.midiInstrument = "flute"
+\set melismaBusyProperties = #'()
+:LP
+
+% Page 1, system 1 (m. 1)
+0 0 0 0 |
+0 0 0 0 |
+0 0 0 0 |
+0 0 0 q1 q2 |
+\break
+
+% Verses: bars 5–10 and 39–44 in the source.
+% Page 2, system 5 (m. 43) repeats from m. 9.
+R{
+3 q2 q1 7, 5, |
+% Page 1, system 2 (m. 6)
+1 q7, q1 5, 0 |
+1 q7, q1 5, 1 |
+1 q7, q1 2 q1 q2 |
+3 q2 q1 7, 5, |
+1 q7, q1 5. q6 |
+\break
+
+% Both verses lead into the same chorus after different transitions.
+LP:
+\alternative {
+\volta 1 {
+:LP
+% Page 1, system 3 (m. 11)
+q4 q3 q2 q4 q3 q2 q1 q5, |
+2/4
+6, q1 q2 |
+4/4
+1 0 q0 q1 q3 q5 |
+7 2'. q1' q5 q3 |
+q4 q4 q5 s6 s5 q0 q6, q1 q3 |
+\break
+% Page 1, system 4 (m. 16)
+5 6. q5 q3 q1 |
+4 q3 s1 s2 q0 q1 q3 q5 |
+7 2'. q1' q7 q1' |
+q2' q1' q5 s3 s1 q0 q1 q2 q3 |
+\break
+% Page 1, system 5 (m. 20)
+3 6, q4 q3 q4 q6 |
+5 - q0 q5 q6 q7 |
+LP:
+}
+\volta 2 {
+:LP
+q4 q3 q2 q4 q3 q2 q1 q3 |
+2 3[ q3 q4 q1' ] q5 q5 q6 q7 |
+\break
+LP:
+}
+}
+:LP
+
+% Chorus: bars 22–28 and 47–53 in the source.
+% Page 3, system 1 (m. 47) repeats from m. 22.
+3' 1' q7 q5 q6 q7 |
+q6 q7 q6 s5 s3 q0 q6 q7 q1' |
+% Page 2, system 1 (m. 24)
+4' q1'. s1' q3' ( q2' ) q1' q6 |
+q4 q4 3[ q6 q1' q3' ] q2' q5 q6 q7 |
+\pageBreak
+% Page 3, system 2 (m. 51) repeats from m. 26.
+3' 1' q7 q5 q6 q7 |
+q3' ( q2' ) q1' s6 s3 q0 q6 q7 q1' |
+% Page 2, system 2 (m. 28)
+4' q1'. s1' q3' q2' q1' q6 |
+}
+% The last two syllables differ on the second pass.
+A{
+3[ q1' q1' q1' ] 3[ q1' q2' q3' ] 2' q2' q1'
+\break
+7 1' 7 5
+2/4
+q6 q6 3[ q6 q5 q3 ]
+4/4
+1 - q0 q1 q2 q3
+% Page 2, system 3 (m. 33)
+4 3[ q4 q1' q7 ] 5 1
+\break
+4 3[ q4 q4 q3 ] 6,. q7,
+1 - - -
+0 0 0 0
+0 0 0 0
+% Page 2, system 4 (m. 38)
+0 0 0 q1 q2
+\break
+|
+3[ q1' q1' q1' ] 3[ q1' q2' q3' ] 2' q2' q1'
+}
+
+% Bridge and coda.
+% Page 3, system 3 (m. 55)
+3[ q7 q7 q1' ] 3[ q7 q7 q1' ] 3[ q7 q7 q6 ] q5. s5 |
+3[ q6 q1' q1' ] 3[ q1' q2' q1' ] 3' q2'. s1' |
+\break
+3[ q7 q7 q1' ] 3[ q7 q7 q1' ] 3[ q7 q7 q6 ] q5. s5 |
+% Page 3, system 4 (m. 58)
+3[ q6 q6 q6 ] 3[ q6 q5 q3 ] 1 3[ q1 q2 q3 ] |
+4 3[ q4 q1' q7 ] 5 1 |
+\break
+4 3[ q4 q4 q3 ] 6,. q7, |
+2/4
+1 - |
+4/4
+0 0 0 q1 q2 |
+% Page 3, system 5 (m. 63)
+3 q2 q1 7, 5, |
+\break
+1 q7, q1 5. q1 |
+q4 q4 q5 q4 q3 q4 q3 q5, |
+2/4
+q6,. s6, 3[ q1 q3 q7 ] |
+4/4
+1' - 0 0 |
+
+L:
+我 唱
+得 不 夠 動 人
+你 別 皺 眉
+我 願 意 和 你
+約 定 至 死 我 只
+想 嬉 戲 唱 遊
+到 下 世 紀 請
+你 別 嫌 我 將 這 煽 情
+奉 獻 給
+你 還 能 憑
+甚 麼 擁 抱 若
+未 令 你 興 奮 便 宜 地
+唱 出 寫 在 情
+歌 的 性 感 還 能 憑
+甚 麼 要 是 愛
+不 可 感 動 人 俗 套 的
+歌 詞 煽 動 你 惻
+忍 _ 誰 人 又
+渴 望 地 老 天 荒 更 簡
+單 未 算 罕 有 誰 人 又
+相 信 一 世 一 生
+這 膚 淺 對 白 來 吧 送
+給 你 叫 幾 _ 百 萬
+人 流 淚 過 的 歌 如 從 未
+聽 過 誓 言 如 幸
+福 _ 摩 天 輪 才 令 我
+因 你 要 呼 天 叫 地
+愛 愛 愛 愛 那 麼 多 將 我
+漫 天 心 血
+一 一 拋 到 銀
+河 _ 誰 是 垃
+圾 誰 不 捨 我 難
+過 分 一 丁 目 贈
+我 _ _ _
+我 唱
+愛 愛 愛 愛 那 麼 多 給 你
+用 力 作 二 十 首 不 捨 不 棄 還
+附 送 你 愛 得 過 火 給 你
+賣 力 唱 二 十 首 真 心 真 意 麥
+克 風 都 因 我 動 容 無 人 及
+我 你 怎 麼 竟 然
+說 K 歌 之 王 是
+我 _
+我 只
+想 跟 你 未 來
+浸 在 愛 河 而
+你 那 呵 欠 絕 得 不 能
+絕 絕 到 溶 掉
+我 _
+
+L:
+_ _
+出 心 裡 話 時
+眼 淚 會 流
+要 是 怕 難 過
+抱 住 我 手 我 只
+得 千 語 萬 言
+放 在 你 心 比
