@@ -8,6 +8,7 @@ ChordsRoman
 
 % The borrowed C/D needs an explicit flat in Roman notation.
 chords=
+\set chordChanges = ##f
 \key d \major
 d1 \once \override ChordName.text = \markup { \concat { \flat "VII/D" } } c2/d g2:maj7 b1:m a1
 \repeat volta 2 {

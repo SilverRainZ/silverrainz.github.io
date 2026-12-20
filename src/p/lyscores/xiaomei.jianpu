@@ -7,6 +7,7 @@ OctavesAfter
 ChordsRoman
 
 chords=
+\set chordChanges = ##f
 \key d \major
 s4 g2. fis2.:m g2. d2. d2. b2.:m e2:m a4 d2.
 a4 b4:m a4 d2. d2. g2. d2. g2. fis2.:m g2. a2. d2. d2. g2. d2. g2. fis2.:m g2. a2. g2. fis2.:m g2. d2. b2.:m e2. e2.:m a2.

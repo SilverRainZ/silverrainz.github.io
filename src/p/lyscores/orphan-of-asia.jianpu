@@ -6,6 +6,7 @@ composer=罗大佑
 ChordsRoman
 
 chords=
+\set chordChanges = ##f
 \key f \major
 f2. f
 \repeat volta 2 {
