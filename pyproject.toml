@@ -24,9 +24,9 @@ docs = [
     "sphinxcontrib-images>=0.9.3",
     # Light/dark/auto score color schemes, not released yet
     # https://github.com/sphinx-notes/lilypond/pull/51
-    # Pin interactive playback for the two trial scores until PR #52 is merged.
+    # Pin interactive playback with the SVG link fix until PR #52 is merged.
     # https://github.com/sphinx-notes/lilypond/pull/52
-    "sphinxnotes-lilypond @ git+https://github.com/sphinx-notes/lilypond.git@e41b34ce1d9ae5b0147eb422591f1bb6408f5ecd",
+    "sphinxnotes-lilypond @ git+https://github.com/sphinx-notes/lilypond.git@860f268aab0578828b9e0634defc8e1682b653d4",
     "sphinxnotes-any @ git+https://github.com/sphinx-notes/any.git@master",
     "sphinx-design",
     # https://github.com/sunpy/ablog/issues/310
