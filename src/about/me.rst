@@ -23,7 +23,7 @@ SilverRainZ
    :avatar: https://github.com/SilverRainZ.png
 
    I am Shengyu Zhang (张盛宇), AKA ``SilverRainZ``, ``LA``.
-   I was born in 1995, from Guangdong, China, and now live in Hebei, China.
+   I was born in 1995, from Guangdong, China, and now live in Beijing, China.
 
    I used to work for Chaitin Tech Inc. (2017~2020), ByteDance Inc. (2021~2024).
 
