@@ -1,10 +1,18 @@
-name: Setup documentation build environment
-description: Install the system dependencies shared by the public and private sites.
+name: Build documentation
+description: Install system dependencies and build the checked-out Sphinx site.
+
+inputs:
+  publish:
+    description: Deploy the built site to GitHub Pages.
+    default: 'false'
 
 outputs:
-  lilypond-path:
-    description: Absolute path to the LilyPond executable for Sphinx.
-    value: ${{ steps.resolve.outputs.path }}
+  artifact:
+    description: Directory containing the generated HTML.
+    value: ${{ steps.pages.outputs.artifact }}
+  page_url:
+    description: GitHub Pages URL when publishing is enabled.
+    value: ${{ steps.pages.outputs.page_url }}
 
 runs:
   using: composite
@@ -30,3 +38,18 @@ runs:
       run: | # See also https://github.com/nguyenvulong/QA/issues/82
         sudo ln -s /usr/lib/x86_64-linux-gnu/blas/libblas.so.3 /usr/lib/x86_64-linux-gnu/ || true
         sudo ln -s /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3 /usr/lib/x86_64-linux-gnu/ || true
+    - id: pages
+      uses: sphinx-notes/pages@v3
+      with:
+        documentation_path: src
+        pyproject_extras: ''
+        pyproject_group: docs
+        pypi_installer: uv
+        sphinx_build_options: >-
+          --conf-dir .
+          -D lilypond_lilypond_args=${{ steps.resolve.outputs.path }}
+        cache: true
+        python_version: 3.14
+        sphinx_version: 9.1.0
+        checkout: false
+        publish: ${{ inputs.publish }}
