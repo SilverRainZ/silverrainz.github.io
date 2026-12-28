@@ -1,0 +1,55 @@
+name: Build documentation
+description: Install system dependencies and build the checked-out Sphinx site.
+
+inputs:
+  publish:
+    description: Deploy the built site to GitHub Pages.
+    default: 'false'
+
+outputs:
+  artifact:
+    description: Directory containing the generated HTML.
+    value: ${{ steps.pages.outputs.artifact }}
+  page_url:
+    description: GitHub Pages URL when publishing is enabled.
+    value: ${{ steps.pages.outputs.page_url }}
+
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: |
+        sudo locale-gen en_US.UTF-8
+        sudo update-locale
+    - uses: awalsh128/cache-apt-pkgs-action@v1.6.1
+      with:
+        packages: timidity imagemagick fonts-noto-cjk graphviz plantuml ffmpeg
+    - name: Setup LilyPond
+      uses: codello/setup-lilypond@v0
+      with:
+        # Interactive playback currently requires this exact engine version.
+        lilypond-version: '2.26.0'
+    - id: resolve
+      shell: bash
+      run: |
+        lilypond_path=$(command -v lilypond)
+        echo "path=$lilypond_path" >> "$GITHUB_OUTPUT"
+    - shell: bash
+      run: | # See also https://github.com/nguyenvulong/QA/issues/82
+        sudo ln -s /usr/lib/x86_64-linux-gnu/blas/libblas.so.3 /usr/lib/x86_64-linux-gnu/ || true
+        sudo ln -s /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3 /usr/lib/x86_64-linux-gnu/ || true
+    - id: pages
+      uses: sphinx-notes/pages@v3
+      with:
+        documentation_path: src
+        pyproject_extras: ''
+        pyproject_group: docs
+        pypi_installer: uv
+        sphinx_build_options: >-
+          --conf-dir .
+          -D lilypond_lilypond_args=${{ steps.resolve.outputs.path }}
+        cache: true
+        python_version: 3.14
+        sphinx_version: 9.1.0
+        checkout: false
+        publish: ${{ inputs.publish }}
