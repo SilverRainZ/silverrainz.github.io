@@ -1,0 +1,32 @@
+name: Setup documentation build environment
+description: Install the system dependencies shared by the public and private sites.
+
+outputs:
+  lilypond-path:
+    description: Absolute path to the LilyPond executable for Sphinx.
+    value: ${{ steps.resolve.outputs.path }}
+
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: |
+        sudo locale-gen en_US.UTF-8
+        sudo update-locale
+    - uses: awalsh128/cache-apt-pkgs-action@v1.6.1
+      with:
+        packages: timidity imagemagick fonts-noto-cjk graphviz plantuml ffmpeg
+    - name: Setup LilyPond
+      uses: codello/setup-lilypond@v0
+      with:
+        # Interactive playback currently requires this exact engine version.
+        lilypond-version: '2.26.0'
+    - id: resolve
+      shell: bash
+      run: |
+        lilypond_path=$(command -v lilypond)
+        echo "path=$lilypond_path" >> "$GITHUB_OUTPUT"
+    - shell: bash
+      run: | # See also https://github.com/nguyenvulong/QA/issues/82
+        sudo ln -s /usr/lib/x86_64-linux-gnu/blas/libblas.so.3 /usr/lib/x86_64-linux-gnu/ || true
+        sudo ln -s /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3 /usr/lib/x86_64-linux-gnu/ || true
